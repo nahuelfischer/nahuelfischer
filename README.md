@@ -1,4 +1,6 @@
 # aboutme
+BSc in CS & Intern at Siemens
+
 ## Interested in
 - Quantitative Finance
 - Physical Modelling
@@ -10,5 +12,5 @@
 - Java
 
 
-Currently doing some small projects until I  start my BSc in CS.
+
 
