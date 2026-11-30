@@ -10,6 +10,7 @@ BSc in CS & Intern at Siemens
 - Python
 - C++
 - Java
+- Julia
 
 
 
