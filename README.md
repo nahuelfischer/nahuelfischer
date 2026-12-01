@@ -9,6 +9,7 @@ BSc in CS & Intern at Siemens
 ## Languages
 - Python
 - C++
+- C#
 - Java
 - Julia
 
